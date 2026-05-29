@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>minhas paginas - fontes, mapa e videos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?
+                family=Roboto:wght@400;700
+                & family=Play-fair+Display:wght@700
+                &display=swap"
+                rel="stylesheet">
+                <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>minha pagina completa</h1>
+        <p>fontes, maps e videos em html</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>sobre o local</h2>
+            <p>
+                este texto usa a fonte <strong>Roboto</strong>,
+                importada do google fonts. fontes externas deixam o 
+                site com uma aparencia mais profissional.
+            </p>
+            <p>
+             você pode combinar varias fontes: uma para titulos 
+             e outra para o corpo do texto.
+            </p>
+        </section>
+
+        <section>
+            <h2>localização</h2>
+            <p>encontre-nos no mapa abaixo:</p>
+            <div class="mapa-container">
+                <iframe src="https://www.google.com/maps?q=-23.5613,-46.6562&hl=pt-BR&z=15&output=embed" width="600" height="450" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="mapa da localização"></iframe>
+            </div>
+        </section>
+
+        <section>
+            <h2>video</h2>
+            <div class="video-conteiner">
+                <video controls loop poster="imagens/capa.jpg">
+                    <source src="video/videoplayback.mp4" type="video/mp4">
+                    <source src="video/meu-video.webm" type="video/webm">
+                    seu navegador não suporta a reprodução de video.
+                </video>
+            </div>
+            <p class="veideo-info">
+                formatos suportados: MP4(recomendado), WebM, OGG
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Aula de frontend &mdash; Fontes, Mapas e video</p>
+    </footer>
+
+</body>
+</html>
